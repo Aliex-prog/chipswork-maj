@@ -1,8 +1,8 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "fichier": "ChipsWork-Setup.exe",
-  "sha256": "372e71ee43ba55cb30e9ee0e1db610a2ad8b51e91fda2e5ae0484d6d438e775c",
-  "taille": 7718400,
-  "notes": "Premiere version",
+  "sha256": "4793cbb8b14e856b91041602d202b6c942ffdbde7efe5d463c096281d15ebbd3",
+  "taille": 7720960,
+  "notes": "Quoi de neuf et mot d'accueil",
   "date": "2026-12-05"
 }
