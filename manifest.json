@@ -1,8 +1,8 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "fichier": "ChipsWork-Setup.exe",
-  "sha256": "e4af12627c3a9284d44a13bc6c3768429aa341c4e1e90dbf6d1acd6910285a86",
-  "taille": 8475136,
-  "notes": "La v4.0, Une mise à jour MAJEURE !!!",
+  "sha256": "4453ddb1d8a08ca88fc9ba4db36033abb1cf609d7193962f829803a5096b3d55",
+  "taille": 8560640,
+  "notes": "Une mise à jour MAJEURE !!!",
   "date": "2026-12-06"
 }
