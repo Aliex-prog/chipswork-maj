@@ -1,0 +1,9 @@
+{
+  "version": "1.2",
+  "code": 3,
+  "fichier": "ChipsWork-mobile-1.2.apk",
+  "sha256": "26a619919e493547bba4ce490521df09746a05fa968c606353995cc673e86d9c",
+  "taille": 256020,
+  "notes": "Animation à l'ouverture. Fenêtre « Mise à jour disponible » dès l'ouverture. Le bouton + crée un projet, les notes de chaque projet sont visibles, réglages plus simples.",
+  "date": "2026-12-08"
+}
