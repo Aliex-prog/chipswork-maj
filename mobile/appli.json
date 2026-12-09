@@ -1,9 +1,9 @@
 {
-  "version": "1.2",
-  "code": 3,
-  "fichier": "ChipsWork-mobile-1.2.apk",
-  "sha256": "26a619919e493547bba4ce490521df09746a05fa968c606353995cc673e86d9c",
-  "taille": 256020,
-  "notes": "Animation à l'ouverture. Fenêtre « Mise à jour disponible » dès l'ouverture. Le bouton + crée un projet, les notes de chaque projet sont visibles, réglages plus simples.",
-  "date": "2026-12-08"
+  "version": "1.3.1",
+  "code": 5,
+  "fichier": "ChipsWork-mobile-1.3.1.apk",
+  "sha256": "50c59c1c45025b988728e1152e3b273c7f928b2711dd5f0370c63eafc7136b04",
+  "taille": 261629,
+  "notes": "Aperçu Instagram et TikTok de tes affiches (post, story, grille du profil), aussi envoyé depuis le PC, avec un bouton retour bien visible.",
+  "date": "2026-12-09"
 }
